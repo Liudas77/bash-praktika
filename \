@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+#skriptas blogai paleistas
+
+if [[ $# != 2 ]]; then
+
