@@ -1,0 +1,20 @@
+name: Grandinė
+on: push
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Vykdomi testai"
+
+  surinkimas:
+    needs: testai
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Vykdomas surinkimas"
+
+  diegimas:
+    needs: surinkimas
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Vykdomas diegimas"
